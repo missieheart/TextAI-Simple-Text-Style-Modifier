@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TextAI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>TextAI</h1>
+    <p>Modify your text based on style preference</p>
+
+    <textarea id="inputText" placeholder="Enter your text here..."></textarea>
+
+    <select id="styleChoice">
+        <option value="normal">Normal</option>
+        <option value="professional">Professional</option>
+    </select>
+
+    <button onclick="modifyText()">Modify Text</button>
+
+    <h3>Result:</h3>
+    <textarea id="outputText" readonly></textarea>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
